@@ -3,7 +3,7 @@
 # Hi 👋, I'm Ujjwal Kaul
 
 <p>
-  <b>Full-Stack & Android Developer</b> · Building clean, tactile software & web experiences
+  <b>Full-Stack & Android Developer</b> · Building clean, tactile software &amp; web experiences
 </p>
 
 <p>
@@ -31,16 +31,17 @@
         <a href="https://dub.fly.dev">
           <img src="https://img.shields.io/badge/Live_Relay-dub.fly.dev-7B3FE4?style=flat-square&logo=flydotio&logoColor=white" alt="DubParty Live Relay" />
         </a>
+        <img src="https://img.shields.io/badge/Platform-Android_%26_Android_TV-A3E635?style=flat-square&logo=android&logoColor=0D091A" alt="Android and Android TV" />
         <img src="https://img.shields.io/badge/Google_Play-Closed_Testing_(Alpha)-34A853?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play Closed Testing" />
       </p>
-      <p align="center"><b>Cross-Device Party Movie Dubbing Game (Android, Android TV &amp; Mobile Web)</b></p>
+      <p align="center"><b>Party Movie-Dubbing Game for Android &amp; Android TV with Zero-Install Web Controllers</b></p>
       <ul>
-        <li><b>Hybrid Online &amp; Offline Multiplayer:</b> Hosts 2–8 players + overflow Audience across Android phones, tablets, and 10-foot D-pad Android TVs—bridging remote guests via <b>Fly.io</b> WebSockets and offline LAN/hotspot rooms via an embedded <b>Ktor CIO</b> server with zero-install vanilla JS web controllers and QR pairing.</li>
-        <li><b>Synced Media &amp; Audio Pipeline:</b> Plays muted <b>Media3 ExoPlayer</b> clip windows in sync with on-device Android TTS voice styles and 35 bundled <code>.wav</code> SFX cues mixed at 24 kHz PCM, with real-time gated RMS loudness equalization.</li>
-        <li><b>Cloud Clip Pack &amp; Relay Backend:</b> Powered by a standalone <b>Ktor Netty</b> server deployed on <b>Fly.io</b> with <b>MongoDB Atlas</b> GridFS pack storage, syncing <code>.mp4</code> + <code>.srt</code> packs locally for offline-first replay.</li>
+        <li><b>Cross-Device Party Multiplayer:</b> Hosts 2–8 players + overflow Audience on Android phones, tablets, and 10-foot D-pad Android TVs—pairing QR lobbies and zero-install vanilla JS web controllers across live <b>Fly.io</b> WebSocket rooms and an embedded <b>Ktor CIO</b> server for offline LAN play, with synced <b>Media3 ExoPlayer</b> dubbing, 24 kHz PCM TTS + 35 SFX cues, and live replay voting.</li>
+        <li><b>Rust Backend Migration (<code>pack-server-rs</code>):</b> Migrated the <b>Fly.io</b> pack &amp; relay server from Kotlin/JVM to <b>Rust</b> (<code>axum</code> + <code>tokio</code> + <code>mongodb</code> + <code>rustls</code>), cutting idle RAM from <code>~135 MB</code> to <code>~5 MiB</code> (<code>~27×</code> reduction; <code>~26.5 MiB</code> under load on a 256 MB VM) and cold boot time by <code>~15×</code> (<code>~5.3s</code> → <code>~357 ms</code>).</li>
+        <li><b>Systems &amp; Media Pipeline:</b> Non-blocking bounded <code>mpsc</code> WebSocket relay queues with borrowed <code>RelayEnvelope</code> parsing and <code>Arc&lt;str&gt;</code> fan-out, true streaming GridFS uploads/downloads with HTTP <code>Range</code> (<code>206</code>), Brotli + SHA-256 <code>ETag</code> cached web assets, and an automated Python public-domain clip-pack curation/transcription/build pipeline.</li>
       </ul>
       <p align="center">
-        <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Android TV</code> · <code>Media3 ExoPlayer</code> · <code>Ktor</code> · <code>WebSockets</code> · <code>MongoDB</code> · <code>Fly.io</code>
+        <code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Android TV</code> · <code>Rust</code> · <code>Axum</code> · <code>Tokio</code> · <code>WebSockets</code> · <code>MongoDB</code> · <code>Fly.io</code>
       </p>
     </td>
   </tr>
@@ -88,6 +89,11 @@
 
 #### 💻 Languages
 <p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/rust/000000" />
+    <img src="https://cdn.simpleicons.org/rust/000000" alt="Rust" width="42" height="42" />
+  </picture>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="Go" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="42" height="42" />&nbsp;&nbsp;
